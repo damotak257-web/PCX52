@@ -3502,22 +3502,22 @@ void ImGuiFullscreen::SetTheme(std::string_view theme)
 {
 	if (theme == "Dark")
 	{
-		UIBackgroundColor = HEX_TO_IMVEC4(0x212121, 0xff);
+		UIBackgroundColor = HEX_TO_IMVEC4(0x120a24, 0xff);
 		UIBackgroundTextColor = HEX_TO_IMVEC4(0xffffff, 0xff);
 		UIBackgroundLineColor = HEX_TO_IMVEC4(0xf0f0f0, 0xff);
-		UIBackgroundHighlightColor = HEX_TO_IMVEC4(0x4b4b4b, 0xff);
-		UIPopupBackgroundColor = HEX_TO_IMVEC4(0x212121, 0xf2);
-		UIPrimaryColor = HEX_TO_IMVEC4(0x2e2e2e, 0xff);
-		UIPrimaryLightColor = HEX_TO_IMVEC4(0x484848, 0xff);
+		UIBackgroundHighlightColor = HEX_TO_IMVEC4(0x3b1d6e, 0xff);
+		UIPopupBackgroundColor = HEX_TO_IMVEC4(0x120a24, 0xf2);
+		UIPrimaryColor = HEX_TO_IMVEC4(0x1d1238, 0xff);
+		UIPrimaryLightColor = HEX_TO_IMVEC4(0x4c2a8a, 0xff);
 		UIPrimaryDarkColor = HEX_TO_IMVEC4(0x000000, 0xff);
 		UIPrimaryTextColor = HEX_TO_IMVEC4(0xffffff, 0xff);
 		UITextShadowColor = HEX_TO_IMVEC4(0x000000, 0x40);
 		UIDisabledColor = HEX_TO_IMVEC4(0xaaaaaa, 0xff);
-		UITextHighlightColor = HEX_TO_IMVEC4(0x90caf9, 0xff);
+		UITextHighlightColor = HEX_TO_IMVEC4(0xc48dff, 0xff);
 		UIPrimaryLineColor = HEX_TO_IMVEC4(0xffffff, 0xff);
-		UISecondaryColor = HEX_TO_IMVEC4(0x0d47a1, 0xff);
-		UISecondaryStrongColor = HEX_TO_IMVEC4(0x63a4ff, 0xff);
-		UISecondaryWeakColor = HEX_TO_IMVEC4(0x002171, 0xff);
+		UISecondaryColor = HEX_TO_IMVEC4(0x7c3aed, 0xff);
+		UISecondaryStrongColor = HEX_TO_IMVEC4(0xa78bfa, 0xff);
+		UISecondaryWeakColor = HEX_TO_IMVEC4(0x2a1060, 0xff);
 		UISecondaryTextColor = HEX_TO_IMVEC4(0xffffff, 0xff);
 	}
 	else if (theme == "Light")
@@ -3546,7 +3546,7 @@ void ImGuiFullscreen::SetTheme(std::string_view theme)
 		UIBackgroundTextColor = HEX_TO_IMVEC4(0xffffff, 0xff);
 		UIBackgroundLineColor = HEX_TO_IMVEC4(0xf0f0f0, 0xff);
 		UIBackgroundHighlightColor = HEX_TO_IMVEC4(0x0c0c0c, 0xff);
-		UIPopupBackgroundColor = HEX_TO_IMVEC4(0x212121, 0xf2);
+		UIPopupBackgroundColor = HEX_TO_IMVEC4(0x120a24, 0xf2);
 		UIPrimaryColor = HEX_TO_IMVEC4(0x0a0a0a, 0xff);
 		UIPrimaryLightColor = HEX_TO_IMVEC4(0xb5b5b5, 0xff);
 		UIPrimaryDarkColor = HEX_TO_IMVEC4(0x0A0A0A, 0xff);
@@ -3586,7 +3586,7 @@ void ImGuiFullscreen::SetTheme(std::string_view theme)
 		UIBackgroundTextColor = HEX_TO_IMVEC4(0xffffff, 0xff);
 		UIBackgroundLineColor = HEX_TO_IMVEC4(0xf0f0f0, 0xff);
 		UIBackgroundHighlightColor = HEX_TO_IMVEC4(0x484d57, 0xff);
-		UIPopupBackgroundColor = HEX_TO_IMVEC4(0x212121, 0xf2);
+		UIPopupBackgroundColor = HEX_TO_IMVEC4(0x120a24, 0xf2);
 		UIPrimaryColor = HEX_TO_IMVEC4(0x292d35, 0xff);
 		UIPrimaryLightColor = HEX_TO_IMVEC4(0xb5b5b5, 0xff);
 		UIPrimaryDarkColor = HEX_TO_IMVEC4(0x212121, 0xff);
