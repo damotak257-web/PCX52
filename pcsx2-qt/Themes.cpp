@@ -111,10 +111,10 @@ void QtHost::SetStyleFromSettings()
 		qApp->setStyle(QStyleFactory::create("Fusion"));
 
 		const QColor lighterGray(75, 75, 75);
-		const QColor darkGray(53, 53, 53);
+		const QColor darkGray(38, 32, 54);
 		const QColor gray(128, 128, 128);
-		const QColor black(25, 25, 25);
-		const QColor blue(198, 238, 255);
+		const QColor black(16, 13, 28);
+		const QColor blue(196, 141, 255);
 
 		QPalette darkPalette;
 		darkPalette.setColor(QPalette::Window, darkGray);
@@ -127,7 +127,7 @@ void QtHost::SetStyleFromSettings()
 		darkPalette.setColor(QPalette::Button, darkGray);
 		darkPalette.setColor(QPalette::ButtonText, Qt::white);
 		darkPalette.setColor(QPalette::Link, blue);
-		darkPalette.setColor(QPalette::Highlight, lighterGray);
+		darkPalette.setColor(QPalette::Highlight, QColor(124, 58, 237));
 		darkPalette.setColor(QPalette::HighlightedText, Qt::white);
 		darkPalette.setColor(QPalette::PlaceholderText, QColor(Qt::white).darker());
 
