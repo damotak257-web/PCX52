@@ -3119,7 +3119,7 @@ void FullscreenUI::DrawGameGrid(const ImVec2& heading_size)
 
 	const float title_spacing = LayoutScale(10.0f);
 	const float item_spacing = LayoutScale(20.0f);
-	const float item_width_with_spacing = std::floor(LayoutScale(LAYOUT_SCREEN_WIDTH / 5.0f));
+	const float item_width_with_spacing = std::floor(LayoutScale(LAYOUT_SCREEN_WIDTH / 7.0f));
 	const float item_width = item_width_with_spacing - item_spacing;
 	const float image_width = item_width - (style.FramePadding.x * 2.0f);
 	const float image_height = image_width * 1.33f;
