@@ -4974,9 +4974,9 @@ void FullscreenUI::DrawAchievementsLoginWindow()
 		if (s_achievements_login_show_dismiss)
 		{
 			// keep dialog open and let user explicitly dismiss.
-			ImGui::PushStyleColor(ImGuiCol_Button, ImVec4(0.2f, 0.5f, 0.9f, 1.0f));
-			ImGui::PushStyleColor(ImGuiCol_ButtonHovered, ImVec4(0.3f, 0.6f, 1.0f, 1.0f));
-			ImGui::PushStyleColor(ImGuiCol_ButtonActive, ImVec4(0.1f, 0.4f, 0.8f, 1.0f));
+			ImGui::PushStyleColor(ImGuiCol_Button, ImVec4(0.49f, 0.23f, 0.93f, 1.0f));
+			ImGui::PushStyleColor(ImGuiCol_ButtonHovered, ImVec4(0.62f, 0.38f, 1.0f, 1.0f));
+			ImGui::PushStyleColor(ImGuiCol_ButtonActive, ImVec4(0.38f, 0.15f, 0.75f, 1.0f));
 
 			if ((ImGui::Button(FSUI_CSTR("Dismiss"), ImVec2(button_width, button_height)) || WantsToCloseMenu()) && !s_achievements_login_logging_in)
 			{
@@ -5056,9 +5056,9 @@ void FullscreenUI::DrawAchievementsLoginWindow()
 
 		if (can_login)
 		{
-			ImGui::PushStyleColor(ImGuiCol_Button, ImVec4(0.2f, 0.5f, 0.9f, 1.0f));
-			ImGui::PushStyleColor(ImGuiCol_ButtonHovered, ImVec4(0.3f, 0.6f, 1.0f, 1.0f));
-			ImGui::PushStyleColor(ImGuiCol_ButtonActive, ImVec4(0.1f, 0.4f, 0.8f, 1.0f));
+			ImGui::PushStyleColor(ImGuiCol_Button, ImVec4(0.49f, 0.23f, 0.93f, 1.0f));
+			ImGui::PushStyleColor(ImGuiCol_ButtonHovered, ImVec4(0.62f, 0.38f, 1.0f, 1.0f));
+			ImGui::PushStyleColor(ImGuiCol_ButtonActive, ImVec4(0.38f, 0.15f, 0.75f, 1.0f));
 		}
 		else
 		{
