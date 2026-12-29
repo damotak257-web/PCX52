@@ -3329,7 +3329,7 @@ void FullscreenUI::DrawGameListSettingsWindow()
 			QueueResetFocus(FocusResetType::WindowChanged);
 		}
 
-		NavTitle(FSUI_CSTR("Game List Settings"));
+		NavTitle(FSUI_CSTR("Jogos e pasta"));
 		EndNavBar();
 	}
 
@@ -3356,10 +3356,10 @@ void FullscreenUI::DrawGameListSettingsWindow()
 
 	BeginMenuButtons();
 
-	MenuHeading(FSUI_CSTR("Search Directories"));
-	if (MenuButton(FSUI_ICONSTR(ICON_FA_FOLDER_PLUS, "Add Search Directory"), FSUI_CSTR("Adds a new directory to the game search list.")))
+	MenuHeading(FSUI_CSTR("Pasta dos jogos"));
+	if (MenuButton(FSUI_ICONSTR(ICON_FA_FOLDER_PLUS, "Adicionar pasta de jogos (todos de uma vez)"), FSUI_CSTR("Escolha a pasta onde ficam seus jogos e todos entram de uma vez, com as capinhas.")))
 	{
-		OpenFileSelector(FSUI_ICONSTR(ICON_FA_FOLDER_PLUS, "Add Search Directory"), true, [](const std::string& dir) {
+		OpenFileSelector(FSUI_ICONSTR(ICON_FA_FOLDER_PLUS, "Adicionar pasta de jogos (todos de uma vez)"), true, [](const std::string& dir) {
 			if (!dir.empty())
 			{
 				auto lock = Host::GetSettingsLock();
@@ -4299,9 +4299,9 @@ TRANSLATE_NOOP("FullscreenUI", "A resume save state created at %s was found.\n\n
 TRANSLATE_NOOP("FullscreenUI", "No Game Selected");
 TRANSLATE_NOOP("FullscreenUI", "Region: ");
 TRANSLATE_NOOP("FullscreenUI", "Compatibility: ");
-TRANSLATE_NOOP("FullscreenUI", "Game List Settings");
-TRANSLATE_NOOP("FullscreenUI", "Search Directories");
-TRANSLATE_NOOP("FullscreenUI", "Adds a new directory to the game search list.");
+TRANSLATE_NOOP("FullscreenUI", "Jogos e pasta");
+TRANSLATE_NOOP("FullscreenUI", "Pasta dos jogos");
+TRANSLATE_NOOP("FullscreenUI", "Escolha a pasta onde ficam seus jogos e todos entram de uma vez, com as capinhas.");
 TRANSLATE_NOOP("FullscreenUI", "Scanning Subdirectories");
 TRANSLATE_NOOP("FullscreenUI", "Not Scanning Subdirectories");
 TRANSLATE_NOOP("FullscreenUI", "List Settings");
@@ -4408,7 +4408,7 @@ TRANSLATE_NOOP("FullscreenUI", "Fast Boot");
 TRANSLATE_NOOP("FullscreenUI", "Full Boot");
 TRANSLATE_NOOP("FullscreenUI", "Reset Play Time");
 TRANSLATE_NOOP("FullscreenUI", "Confirm Reset");
-TRANSLATE_NOOP("FullscreenUI", "Add Search Directory");
+TRANSLATE_NOOP("FullscreenUI", "Adicionar pasta de jogos (todos de uma vez)");
 TRANSLATE_NOOP("FullscreenUI", "Open in File Browser");
 TRANSLATE_NOOP("FullscreenUI", "Disable Subdirectory Scanning");
 TRANSLATE_NOOP("FullscreenUI", "Enable Subdirectory Scanning");
