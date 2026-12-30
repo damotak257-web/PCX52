@@ -3894,7 +3894,7 @@ void FullscreenUI::DrawCoverDownloaderWindow()
 	ImGui::SetNextWindowPos(
 		(ImGui::GetIO().DisplaySize - LayoutScale(0.0f, ImGuiFullscreen::LAYOUT_FOOTER_HEIGHT)) * 0.5f,
 		ImGuiCond_Always, ImVec2(0.5f, 0.5f));
-	ImGui::OpenPopup(FSUI_ICONSTR(ICON_FA_DOWNLOAD, "Cover Downloader"));
+	ImGui::OpenPopup(FSUI_ICONSTR(ICON_FA_DOWNLOAD, "Baixar capas dos jogos"));
 
 	ImGui::PushFont(g_large_font.first, g_large_font.second);
 	ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, LayoutScale(20.0f, 20.0f));
@@ -3910,7 +3910,7 @@ void FullscreenUI::DrawCoverDownloaderWindow()
 	bool is_open = !WantsToCloseMenu();
 	const u32 flags = ImGuiWindowFlags_NoCollapse | ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoScrollbar;
 
-	if (ImGui::BeginPopupModal(FSUI_ICONSTR(ICON_FA_DOWNLOAD, "Cover Downloader"), &is_open, flags))
+	if (ImGui::BeginPopupModal(FSUI_ICONSTR(ICON_FA_DOWNLOAD, "Baixar capas dos jogos"), &is_open, flags))
 	{
 		ImGui::PushStyleColor(ImGuiCol_Text, UIBackgroundTextColor);
 		BeginMenuButtons();
