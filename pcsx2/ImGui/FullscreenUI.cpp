@@ -3174,7 +3174,7 @@ void FullscreenUI::DrawGameGrid(const ImVec2& heading_size)
 			bb.Min += style.FramePadding;
 			bb.Max -= style.FramePadding;
 
-			DrawGameCover(entry, ImGui::GetWindowDrawList(), bb.Min, bb.Min + image_size);
+			if (hovered) { const ImVec2 big(image_size.x * 1.35f, image_size.y * 1.35f); DrawGameCover(entry, ImGui::GetWindowDrawList(), bb.Min - ImVec2(big.x * 0.17f, big.y * 0.17f), bb.Min - ImVec2(big.x * 0.17f, big.y * 0.17f) + big); ImGui::GetWindowDrawList()->AddText(g_large_font.first, g_large_font.second * 1.6f, ImVec2(LayoutScale(60.0f), ImGui::GetIO().DisplaySize.y - LayoutScale(220.0f)), IM_COL32(255,255,255,255), entry->GetTitle(true).c_str()); } else { DrawGameCover(entry, ImGui::GetWindowDrawList(), bb.Min, bb.Min + image_size); }
 			if (s_show_favorite_icons && entry->is_favorite)
 			{
 				const float star_size = std::clamp(image_width * 0.12f, LayoutScale(18.0f), LayoutScale(42.0f));
