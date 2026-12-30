@@ -3916,7 +3916,7 @@ void FullscreenUI::DrawCoverDownloaderWindow()
 		BeginMenuButtons();
 		ResetFocusHere();
 
-		ImGui::TextWrapped("%s", FSUI_CSTR("Baixa a capinha de cada jogo automaticamente. We do not host any cover images, the user must provide their own source for images."));
+		MenuHeading("Capas dos jogos"); MenuHeading("Pasta das capas (imagem manual: serial.jpg)"); ImGui::TextWrapped("%s", FSUI_CSTR("Baixa a capinha de cada jogo automaticamente. We do not host any cover images, the user must provide their own source for images."));
 		ImGui::SetCursorPosY(ImGui::GetCursorPosY() + LayoutScale(8.0f));
 		ImGui::TextWrapped("%s", FSUI_CSTR("Enter one or more cover image URL templates below. Variables such as ${serial} and ${title} are supported. See the Qt Cover Downloader for more information."));
 
