@@ -3282,7 +3282,7 @@ void FullscreenUI::HandleGameListOptions(const GameList::Entry* entry)
 				case 6: // Full Boot
 					DoStartPath(entry_path, std::nullopt, false);
 					break;
-				case 7: ExitFullscreenAndOpenURL(Path::CreateFileURL(EmuFolders::Covers)); break; case 8: ExitFullscreenAndOpenURL(Path::CreateFileURL(EmuFolders::Covers)); break; case 9:
+				case 7: OpenFileSelector(FSUI_ICONSTR(ICON_FA_IMAGE, "Escolher imagem da capa"), false, [entry_serial](const std::string& file) { if (!file.empty() && !entry_serial.empty()) { const std::string dest = Path::Combine(EmuFolders::Covers, entry_serial + ".jpg"); FileSystem::CopyFilePath(file.c_str(), dest.c_str(), true); s_cover_image_map.clear(); Host::RefreshGameListAsync(false); } CloseFileSelector(); }); break; case 8: OpenFileSelector(FSUI_ICONSTR(ICON_FA_IMAGE, "Escolher imagem da capa"), false, [entry_serial](const std::string& file) { if (!file.empty() && !entry_serial.empty()) { const std::string dest = Path::Combine(EmuFolders::Covers, entry_serial + ".jpg"); FileSystem::CopyFilePath(file.c_str(), dest.c_str(), true); s_cover_image_map.clear(); Host::RefreshGameListAsync(false); } CloseFileSelector(); }); break; case 9:
 					{
 						// Close Menu
 						if (!entry_played_time)
