@@ -3246,7 +3246,7 @@ void FullscreenUI::HandleGameListOptions(const GameList::Entry* entry)
 		{FSUI_ICONSTR(ICON_FA_ARROW_ROTATE_LEFT, "Load State"), false},
 		{FSUI_ICONSTR(ICON_PF_START, "Default Boot"), false},
 		{FSUI_ICONSTR(ICON_FA_FORWARD_FAST, "Fast Boot"), false},
-		{FSUI_ICONSTR(ICON_FA_COMPACT_DISC, "Full Boot"), false},
+		{FSUI_ICONSTR(ICON_FA_COMPACT_DISC, "Full Boot"), false}, {FSUI_ICONSTR(ICON_FA_IMAGE, "Botar capa"), false}, {FSUI_ICONSTR(ICON_FA_PEN, "Editar capa"), false},
 	};
 
 	const time_t entry_played_time = GameList::GetCachedPlayedTimeForSerial(entry->serial);
@@ -3282,7 +3282,7 @@ void FullscreenUI::HandleGameListOptions(const GameList::Entry* entry)
 				case 6: // Full Boot
 					DoStartPath(entry_path, std::nullopt, false);
 					break;
-				case 7:
+				case 7: OpenCoverDownloaderWindow(); break; case 8: OpenCoverDownloaderWindow(); break; case 9:
 					{
 						// Close Menu
 						if (!entry_played_time)
