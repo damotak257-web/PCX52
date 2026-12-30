@@ -3282,7 +3282,7 @@ void FullscreenUI::HandleGameListOptions(const GameList::Entry* entry)
 				case 6: // Full Boot
 					DoStartPath(entry_path, std::nullopt, false);
 					break;
-				case 7: OpenCoverDownloaderWindow(); break; case 8: OpenCoverDownloaderWindow(); break; case 9:
+				case 7: ExitFullscreenAndOpenURL(Path::CreateFileURL(EmuFolders::Covers)); break; case 8: ExitFullscreenAndOpenURL(Path::CreateFileURL(EmuFolders::Covers)); break; case 9:
 					{
 						// Close Menu
 						if (!entry_played_time)
@@ -3894,7 +3894,7 @@ void FullscreenUI::DrawCoverDownloaderWindow()
 	ImGui::SetNextWindowPos(
 		(ImGui::GetIO().DisplaySize - LayoutScale(0.0f, ImGuiFullscreen::LAYOUT_FOOTER_HEIGHT)) * 0.5f,
 		ImGuiCond_Always, ImVec2(0.5f, 0.5f));
-	ImGui::OpenPopup(FSUI_ICONSTR(ICON_FA_DOWNLOAD, "Baixar capas dos jogos"));
+	ImGui::OpenPopup(FSUI_ICONSTR(ICON_FA_DOWNLOAD, "Capas manuais (pasta das capas)"));
 
 	ImGui::PushFont(g_large_font.first, g_large_font.second);
 	ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, LayoutScale(20.0f, 20.0f));
@@ -3910,13 +3910,13 @@ void FullscreenUI::DrawCoverDownloaderWindow()
 	bool is_open = !WantsToCloseMenu();
 	const u32 flags = ImGuiWindowFlags_NoCollapse | ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoScrollbar;
 
-	if (ImGui::BeginPopupModal(FSUI_ICONSTR(ICON_FA_DOWNLOAD, "Baixar capas dos jogos"), &is_open, flags))
+	if (ImGui::BeginPopupModal(FSUI_ICONSTR(ICON_FA_DOWNLOAD, "Capas manuais (pasta das capas)"), &is_open, flags))
 	{
 		ImGui::PushStyleColor(ImGuiCol_Text, UIBackgroundTextColor);
 		BeginMenuButtons();
 		ResetFocusHere();
 
-		MenuHeading("Capas dos jogos"); MenuHeading("Pasta das capas (imagem manual: serial.jpg)"); ImGui::TextWrapped("%s", FSUI_CSTR("Baixa a capinha de cada jogo automaticamente. We do not host any cover images, the user must provide their own source for images."));
+		MenuHeading("Capas dos jogos"); MenuHeading("Pasta das capas (imagem manual: serial.jpg)"); ImGui::TextWrapped("%s", FSUI_CSTR("Coloque a imagem da capa na pasta das capas com o nome do serial do jogo. We do not host any cover images, the user must provide their own source for images."));
 		ImGui::SetCursorPosY(ImGui::GetCursorPosY() + LayoutScale(8.0f));
 		ImGui::TextWrapped("%s", FSUI_CSTR("Enter one or more cover image URL templates below. Variables such as ${serial} and ${title} are supported. See the Qt Cover Downloader for more information."));
 
@@ -4318,7 +4318,7 @@ TRANSLATE_NOOP("FullscreenUI", "Forces a full rescan of all games previously ide
 TRANSLATE_NOOP("FullscreenUI", "About PCSX2");
 TRANSLATE_NOOP("FullscreenUI", "PCSX2 is a free and open-source PlayStation 2 (PS2) emulator. Its purpose is to emulate the PS2's hardware, using a combination of MIPS CPU Interpreters, Recompilers and a Virtual Machine which manages hardware states and PS2 system memory. This allows you to play PS2 games on your PC, with many additional features and benefits.");
 TRANSLATE_NOOP("FullscreenUI", "PlayStation 2 and PS2 are registered trademarks of Sony Interactive Entertainment. This application is not affiliated in any way with Sony Interactive Entertainment.");
-TRANSLATE_NOOP("FullscreenUI", "Baixa a capinha de cada jogo automaticamente. We do not host any cover images, the user must provide their own source for images.");
+TRANSLATE_NOOP("FullscreenUI", "Coloque a imagem da capa na pasta das capas com o nome do serial do jogo. We do not host any cover images, the user must provide their own source for images.");
 TRANSLATE_NOOP("FullscreenUI", "Enter one or more cover image URL templates below. Variables such as ${serial} and ${title} are supported. See the Qt Cover Downloader for more information.");
 TRANSLATE_NOOP("FullscreenUI", "URLs:");
 TRANSLATE_NOOP("FullscreenUI", "Saves covers using the game's title instead of serial number.");
